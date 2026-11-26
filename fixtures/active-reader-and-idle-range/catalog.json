@@ -1,0 +1,19 @@
+{
+  "case": "active-reader-and-idle-range",
+  "files": {
+    "main": {
+      "sql": "main.sql",
+      "tables": {
+        "segments": 2,
+        "versions": 4,
+        "transactions": 1,
+        "consumers": 1,
+        "readers": 1
+      }
+    }
+  },
+  "event_count": 4,
+  "limits": {
+    "capacity_bytes": 960
+  }
+}

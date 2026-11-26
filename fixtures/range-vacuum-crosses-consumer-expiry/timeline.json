@@ -1,0 +1,99 @@
+[
+  {
+    "at": 20,
+    "action": "vacuum_request",
+    "args": [
+      "east"
+    ]
+  },
+  {
+    "at": 21,
+    "action": "close_reader",
+    "args": [
+      "read-e"
+    ]
+  },
+  {
+    "at": 22,
+    "action": "vacuum_request",
+    "args": [
+      "west"
+    ]
+  },
+  {
+    "at": 24,
+    "action": "read_changes",
+    "args": [
+      "c-cross"
+    ]
+  },
+  {
+    "at": 25,
+    "action": "expire",
+    "args": [
+      "c-cross"
+    ]
+  },
+  {
+    "at": 26,
+    "action": "vacuum_request",
+    "args": [
+      "east"
+    ]
+  },
+  {
+    "at": 27,
+    "action": "unlink_unknown",
+    "args": [
+      "e1"
+    ]
+  },
+  {
+    "at": 28,
+    "action": "write",
+    "args": [
+      "east",
+      "y",
+      22,
+      "本周",
+      420
+    ]
+  },
+  {
+    "at": 29,
+    "action": "restart",
+    "args": [
+      "db"
+    ]
+  },
+  {
+    "at": 30,
+    "action": "resume",
+    "args": [
+      "c-cross",
+      9
+    ]
+  },
+  {
+    "at": 31,
+    "action": "unlink_confirm",
+    "args": [
+      "e1"
+    ]
+  },
+  {
+    "at": 32,
+    "action": "initialize",
+    "args": [
+      "c-cross",
+      "east"
+    ]
+  },
+  {
+    "at": 33,
+    "action": "read_changes",
+    "args": [
+      "c-west"
+    ]
+  }
+]

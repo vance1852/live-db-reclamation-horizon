@@ -1,0 +1,19 @@
+{
+  "case": "range-vacuum-crosses-consumer-expiry",
+  "files": {
+    "main": {
+      "sql": "main.sql",
+      "tables": {
+        "segments": 4,
+        "versions": 6,
+        "transactions": 2,
+        "consumers": 2,
+        "readers": 1
+      }
+    }
+  },
+  "event_count": 13,
+  "limits": {
+    "capacity_bytes": 2500
+  }
+}

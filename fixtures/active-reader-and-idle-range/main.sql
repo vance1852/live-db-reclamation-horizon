@@ -1,0 +1,16 @@
+BEGIN TRANSACTION;
+CREATE TABLE "consumers" (id TEXT PRIMARY KEY, ranges TEXT, cursor INTEGER, until INTEGER);
+INSERT INTO "consumers" VALUES('south-track','south',10,24);
+CREATE TABLE "readers" (id TEXT PRIMARY KEY, range_id TEXT, cut INTEGER);
+INSERT INTO "readers" VALUES('stay','north',6);
+CREATE TABLE "segments" (id TEXT PRIMARY KEY, range_id TEXT, lo INTEGER, hi INTEGER, bytes INTEGER);
+INSERT INTO "segments" VALUES('n0','north',0,8,450);
+INSERT INTO "segments" VALUES('s0','south',0,8,390);
+CREATE TABLE "transactions" (id TEXT PRIMARY KEY, begin_pos INTEGER, commit_pos INTEGER, ranges TEXT);
+INSERT INTO "transactions" VALUES('r',9,10,'north|south');
+CREATE TABLE "versions" (range_id TEXT, row_key TEXT, pos INTEGER, op TEXT, value TEXT);
+INSERT INTO "versions" VALUES('north','a',3,'put','甲');
+INSERT INTO "versions" VALUES('north','a',10,'put','乙');
+INSERT INTO "versions" VALUES('south','b',2,'put','丙');
+INSERT INTO "versions" VALUES('south','b',10,'put','丁');
+COMMIT;
